@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database - contains personal job search data
+database/jobagent.db
+database/*.db
+
+# Job descriptions and history - contains scraped personal data
+JobAgent/scraped_jobs/
+JobAgent/history.json
+
+# Reference materials - contains resume and personal info
+JobAgent/references/
+
+# Personal notes
+utils/*.py
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
